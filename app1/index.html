@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors - Player</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAD//wAAKysrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREAAAAAAAAREQEREREREBERAQAAAAAQEREBAAAAABAREQEBEAEQEBERAQEQARAQEREBARABEBAREQEBEAEQEBERAQAAAAAQEREBAAAAABAREQEREREREBERAAAAAAAAEREREREREREREREREREREREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        rel="icon" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Pantalla 1-->
+    <div id="screen1">
+        <h1>🪨📄✂️ Rock Paper Scissors</h1>
+        <h2>Join Game</h2>
+        <input type="text" id="player-name" placeholder="Enter your name">
+        <button id="join-btn">Join Game</button>
+        <p id="join-message"></p>
+    </div>
+
+    <!-- Pantalla 2 -->
+    <div id="screen2">
+        <h1>🪨📄✂️ Rock Paper Scissors</h1>
+        <h2>Waiting for another player...</h2>
+        <p>Get ready to play!</p>
+    </div>
+
+    <!-- Pantalla 3 -->
+    <div id="screen3">
+        <h1>🪨📄✂️ Rock Paper Scissors</h1>
+        <h2>Make your choice!</h2>
+        <p id="player-info">Player: <span id="current-player"></span></p>
+        
+        <div class="choices">
+            <button class="choice-btn" data-choice="rock">
+                <span class="choice-emoji">🪨</span>
+                <span class="choice-text">Rock</span>
+            </button>
+            <button class="choice-btn" data-choice="paper">
+                <span class="choice-emoji">📄</span>
+                <span class="choice-text">Paper</span>
+            </button>
+            <button class="choice-btn" data-choice="scissors">
+                <span class="choice-emoji">✂️</span>
+                <span class="choice-text">Scissors</span>
+            </button>
+        </div>
+        
+        <p id="choice-message"></p>
+        <p id="score">Your Score: <span id="current-score">0</span></p>
+    </div>
+
+    <!-- Pantalla 4: Resultado juego -->
+    <div id="screen4">
+        <h1>🪨📄✂️ Rock Paper Scissors</h1>
+        <h2 id="result-title"></h2>
+        <div id="result-details"></div>
+        <p>Next round starting in <span id="countdown">3</span> seconds...</p>
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

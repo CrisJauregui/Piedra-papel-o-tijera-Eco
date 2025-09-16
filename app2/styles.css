@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b977c3;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+div[id^="screen"] {
+    background-color: #7d417c;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid #a44c9d;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ecf0f1;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #ffffff;
+}
+
+h3 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    color: #db34db;
+}
+
+h4 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.game-status {
+    background-color: #b577b7d9;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.game-status p {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+#players-list {
+    margin: 15px 0;
+    font-size: 1.1em;
+}
+
+#status-message {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0;
+    gap: 20px;
+}
+
+.player-score {
+    background-color: #7d417c;;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+}
+
+.player-score h3 {
+    color: #c353c7d9;
+    margin-bottom: 15px;
+}
+
+.score {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #ff00ea;
+}
+
+.choice-status {
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #7d417c;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.choice-status.made {
+    background-color: #a44c9d;
+    color: white;
+}
+
+.vs-divider {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ff04e6;
+    text-align: center;
+    min-width: 60px;
+}
+
+.result-display {
+    text-align: center;
+}
+
+.battle-visual {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 30px 0;
+    gap: 20px;
+}
+
+.player-choice {
+    background-color: #7d417c;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.choice-display {
+    font-size: 1.2em;
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #7d417c;
+    border-radius: 5px;
+}
+
+.choice-display .choice-emoji {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.vs-result {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #db34d5;
+}
+
+.updated-scores {
+    background-color: #7d417c;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.updated-scores p {
+    font-size: 1.3em;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.next-round {
+    font-size: 1.2em;
+    text-align: center;
+    margin: 20px 0;
+    color: #db34d5;
+    font-weight: bold;
+}
+
+#result-countdown {
+    font-size: 1.5em;
+    color: #db34d5;
+}
+
+.monitor-controls {
+    text-align: center;
+    margin: 25px 0;
+}
+
+button {
+    background-color: #db34d5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px 10px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #9c2598;
+}
+
+#get-state-btn {
+    background-color: #51a5e4;
+}
+
+#get-state-btn:hover {
+    background-color: #b92995;
+}
+
+#game-history {
+    background-color: #7d417c;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid #a44c9d;
+}
+
+#game-history h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.history-item {
+    background-color: #7d417c;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border-left: 4px solid #db34cd;
+    font-size: 0.95em;
+}
+
+.history-time {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#round-winner {
+    font-size: 2em;
+    margin-bottom: 25px;
+    color: #7d417c;
+}
+

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors - Monitor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAD//wAAKysrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREAAAAAAAAREQEREREREBERAQAAAAAQEREBAAAAABAREQEBEAEQEBERAQEQARAQEREBARABEBAREQEBEAEQEBERAQAAAAAQEREBAAAAABAREQEREREREBERAAAAAAAAEREREREREREREREREREREREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        rel="icon" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Pantalla 1  -->
+    <div id="screen1">
+        <h1>🪨📄✂️ Rock Paper Scissors - Monitor</h1>
+        <h2>Game Status</h2>
+        <div class="game-status">
+            <p>Players connected: <span id="players-count">0</span>/2</p>
+            <div id="players-list"></div>
+            <p id="status-message">Waiting for players to join...</p>
+        </div>
+        
+        <div class="monitor-controls">
+            <button id="reset-game-btn">Reset Game</button>
+            <button id="get-state-btn">Refresh State</button>
+        </div>
+    </div>
+
+    <!-- Pantalla 2 -->
+    <div id="screen2">
+        <h1>🪨📄✂️ Rock Paper Scissors - Monitor</h1>
+        <h2>Game in Progress</h2>
+        
+        <div class="scoreboard">
+            <div class="player-score">
+                <h3 id="player1-name">Player 1</h3>
+                <p class="score">Score: <span id="player1-score">0</span></p>
+                <p class="choice-status" id="player1-status">Waiting for choice...</p>
+            </div>
+            
+            <div class="vs-divider">VS</div>
+            
+            <div class="player-score">
+                <h3 id="player2-name">Player 2</h3>
+                <p class="score">Score: <span id="player2-score">0</span></p>
+                <p class="choice-status" id="player2-status">Waiting for choice...</p>
+            </div>
+        </div>
+        
+        <div class="monitor-controls">
+            <button id="reset-game-btn2">Reset Game</button>
+        </div>
+    </div>
+
+    <!-- Pantalla 3 -->
+    <div id="screen3">
+        <h1>🪨📄✂️ Rock Paper Scissors - Monitor</h1>
+        <h2>Round Result</h2>
+        
+        <div class="result-display">
+            <h3 id="round-winner"></h3>
+            <div class="battle-visual">
+                <div class="player-choice">
+                    <h4 id="result-player1-name">Player 1</h4>
+                    <div class="choice-display" id="result-player1-choice"></div>
+                </div>
+                
+                <div class="vs-result">VS</div>
+                
+                <div class="player-choice">
+                    <h4 id="result-player2-name">Player 2</h4>
+                    <div class="choice-display" id="result-player2-choice"></div>
+                </div>
+            </div>
+            
+            <div class="updated-scores">
+                <h3>Updated Scores</h3>
+                <p><span id="final-player1-name">Player 1</span>: <span id="final-player1-score">0</span></p>
+                <p><span id="final-player2-name">Player 2</span>: <span id="final-player2-score">0</span></p>
+            </div>
+        </div>
+        
+        <p class="next-round">Next round starting in <span id="result-countdown">3</span> seconds...</p>
+        
+        <div class="monitor-controls">
+            <button id="reset-game-btn3">Reset Game</button>
+        </div>
+    </div>
+
+    <!-- Historial del juego -->
+    <div id="game-history">
+        <h3>Game History</h3>
+        <div id="history-list">
+            <p>No games played yet</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
